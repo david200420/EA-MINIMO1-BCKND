@@ -27,6 +27,10 @@ const options: swaggerJSDoc.Options = {
         description: 'Business management endpoints'
       },
       {
+        name: 'Categories',
+        description: 'Category management endpoints',
+      },
+      {
         name: 'Authentication',
         description: 'Authentication and authorization endpoints'
       },
@@ -47,7 +51,8 @@ const options: swaggerJSDoc.Options = {
   apis: [
     './src/routes/userRoutes.ts',
     './src/routes/eventRoutes.ts',
-    './src/routes/businessRoutes.ts'
+    './src/routes/businessRoutes.ts',
+        './src/routes/categoryRoutes.ts'
   ],
 };
 

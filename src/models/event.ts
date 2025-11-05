@@ -6,7 +6,7 @@ export interface IEvent {
   schedule: Date;
   location: string;
   description: string;
-  category: string;
+  category?: string;
   capacity: number;
   price: number;
   participants: Types.ObjectId[];
@@ -20,7 +20,7 @@ const eventSchema = new Schema<IEvent>({
   schedule: { type: Date, required: true },
   location: { type: String, required: true },
   description: { type: String, required: true },
-  category: { type: String, required: true },
+  category: { type: String, required: false },
   capacity: { type: Number, required: true },
   price: { type: Number, required: true },
   participants: [{ type: Schema.Types.ObjectId, ref: 'User', default: [] }],
